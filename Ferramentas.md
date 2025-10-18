@@ -1,12 +1,20 @@
 ## Impressora
-### 1.  Reiniciar serviço
+### 1.  Limpar fila
+**Etapas**
 
-### 2.  Limpar fila
-### 3.  PDF de teste
+> 1️⃣ `Stop-Service -Name Spooler -Force `
+> Parao serviço de impressão
+> 2️⃣ `Remove-Item "$spoolFolder\*" -Force -Recurse -ErrorAction SilentlyContinue `
+> Limpa a fila de impressão
+> 3️⃣ `Start-Service -Name Spooler `
+> Inicia novamente o serviço de impressão
+
+### 2.  PDF de teste
+> Baixa e abre no visualizador padrão de pdf para fazer a impressão.
 
 ## Rede
 ### Reiniciar conexão
-> **Etapas**
+**Etapas**
 
 > 1️⃣ `ipconfig /release`
 > Libera o endereço IP atual obtido do servidor DHCP.
