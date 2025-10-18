@@ -50,6 +50,7 @@
 
 ### 2. Teste DNS
 > Testa a lista a baixo de DNS.
+
     "Google 1"     = "8.8.8.8"
     "Google 2"     = "8.8.4.4"
     "Cloudflare 1" = "1.1.1.1"
