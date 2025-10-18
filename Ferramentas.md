@@ -4,7 +4,7 @@
 3.  PDF de teste
 
 ## Rede
-Reiniciar conexão
+### Reiniciar conexão
 Etapas do “reset” de rede manual
 1️⃣ ipconfig /release
 
