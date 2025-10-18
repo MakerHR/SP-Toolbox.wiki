@@ -12,7 +12,7 @@
 > Baixa e abre no visualizador padrão de pdf para fazer a impressão.
 
 ## Rede
-### Reiniciar conexão
+### 1. Reiniciar conexão
 
 > 1️⃣ `ipconfig /release`
 > Libera o endereço IP atual obtido do servidor DHCP.
@@ -47,3 +47,16 @@
 > 7️⃣ `ipconfig /registerdns`
 > Força o computador a registrar novamente o nome e IP no servidor DNS.
 > Útil em redes corporativas, onde o computador precisa atualizar seu registro no DNS interno.
+
+### 2. Teste DNS
+> Testa a lista a baixo de DNS.
+    "Google 1"     = "8.8.8.8"
+    "Google 2"     = "8.8.4.4"
+    "Cloudflare 1" = "1.1.1.1"
+    "Cloudflare 2" = "1.0.0.1"
+    "Quad9"        = "9.9.9.9"
+    "OpenDNS 1"    = "208.67.222.222"
+    "OpenDNS 2"    = "208.67.220.220"
+
+> É medida a latencia para os seguintes dominios "google.com.br", "microsoft.com.br", "cloudflare.com.br", "wikipedia.org.br", "facebook.com.br", "youtube.com.br". e o DNS que tiver o melhor resultado vai ser recomendado.
+
