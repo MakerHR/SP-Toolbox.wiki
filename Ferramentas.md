@@ -59,5 +59,14 @@
     "OpenDNS 1"    = "208.67.222.222"
     "OpenDNS 2"    = "208.67.220.220"
 
-> É medida a latencia para os seguintes dominios "google.com.br", "microsoft.com.br", "cloudflare.com.br", "wikipedia.org.br", "facebook.com.br", "youtube.com.br". e o DNS que tiver o melhor resultado vai ser recomendado.
+> É medida a latencia para os seguintes dominios 
+
+    "google.com.br"
+    "microsoft.com.br"
+    "cloudflare.com.br"
+    "wikipedia.org.br"
+    "facebook.com.br"
+    "youtube.com.br"
+
+e o DNS que tiver o melhor resultado vai ser recomendado.
 
