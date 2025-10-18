@@ -1,6 +1,5 @@
 ## Impressora
 ### 1.  Limpar fila
-**Etapas**
 
 > 1️⃣ `Stop-Service -Name Spooler -Force `
 > Parao serviço de impressão
@@ -14,7 +13,6 @@
 
 ## Rede
 ### Reiniciar conexão
-**Etapas**
 
 > 1️⃣ `ipconfig /release`
 > Libera o endereço IP atual obtido do servidor DHCP.
