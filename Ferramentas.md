@@ -5,8 +5,8 @@
 
 ## Rede
 ### Reiniciar conexão
-Etapas do “reset” de rede manual
-1️⃣ ipconfig /release
+**Etapas**
+1️⃣ `ipconfig /release`
 
 👉 Libera o endereço IP atual obtido do servidor DHCP.
 
